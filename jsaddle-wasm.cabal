@@ -56,7 +56,7 @@ library
     base >=4.16 && <5,
     bytestring >=0.11 && <0.13,
     jsaddle ^>=0.9,
-    template-haskell >=2.20 && <2.24,
+    template-haskell >=2.20 && <2.25,
 
   if arch(wasm32)
     build-depends:
