@@ -57,7 +57,7 @@ jobs:
             ~/.ghc-wasm/.cabal/store
 
       - run: |
-          cp -r dist-newstyle/src/miso-todo*/static public
+          cp -r dist-newstyle/src/todo-mvc*/static public
           wasm32-wasi-cabal --project-file=cabal.release.project install miso-todomvc --install-method=copy --installdir=public
           $(wasm32-wasi-ghc --print-libdir)/post-link.mjs --input public/app.wasm --output public/ghc_wasm_jsffi.js
 
